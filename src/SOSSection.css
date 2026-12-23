@@ -1,0 +1,142 @@
+
+.sos-section {
+  padding: 80px 20px;
+  background: #fff5f5;
+  text-align: center;
+}
+
+.sos-container {
+  max-width: 750px;
+  margin: auto;
+}
+
+.sos-container h2 {
+  font-size: 34px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.sos-container > p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.sos-level {
+  padding: 30px;
+  margin: 25px 0;
+  border-radius: 16px;
+  text-align: left;
+  background: white;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.sos-level h3 {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.sos-level p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.level-one {
+  border-top: 5px solid #e9a23b;
+}
+
+.level-one h3 {
+  color: #bd7411;
+}
+
+.level-two {
+  border-top: 5px solid #e63946;
+}
+
+.level-two h3 {
+  color: #d62839;
+}
+
+.sos-level h4 {
+  margin: 20px 0 12px;
+}
+
+.sos-level input {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.level-one-button,
+.level-two-button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.level-one-button {
+  background: #d99026;
+}
+
+.level-two-button {
+  background: #dc3545;
+}
+
+.level-one-button:hover {
+  background: #b87513;
+}
+
+.level-two-button:hover {
+  background: #b82030;
+}
+
+.sos-status {
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  color: #333;
+}
+
+.message-preview {
+  margin-top: 25px;
+  padding: 20px;
+  background: #fff8e8;
+  border: 1px solid #f0d7a5;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+
+.message-preview h4 {
+  color: #9a6414;
+}
+
+.message-preview p {
+  line-height: 1.6;
+  color: #333;
+}
+
+.message-preview button {
+  padding: 12px 20px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.sos-note {
+  font-size: 13px;
+  color: #777;
+  margin-top: 20px;
+}

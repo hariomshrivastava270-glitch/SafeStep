@@ -1,11 +1,11 @@
 
 import './App.css'
 import MapSection from './mapsection'
+import SOSSection from './SOSSection'
 
 function App() {
   return (
     <div className="app">
-      <MapSection />
 
       {/* Navigation Bar */}
       <nav className="navbar">
@@ -14,13 +14,14 @@ function App() {
         <div className="nav-links">
           <a href="#home">Home</a>
           <a href="#features">Features</a>
+          <a href="#route">Safe Route</a>
           <a href="#safety">Safety Tips</a>
           <a href="#about">About Us</a>
         </div>
 
-        <a href="tel:112" className="nav-button">
-          Emergency 112
-        </a>
+      <a href="#sos" className="nav-button">
+  Emergency SOS
+</a>
       </nav>
 
       {/* Hero Section */}
@@ -62,9 +63,8 @@ function App() {
         </div>
       </section>
 
-      {/* Features Section */}
+      {/* Features */}
       <section className="features-section" id="features">
-
         <div className="section-heading">
           <p>WHAT WE OFFER</p>
           <h2>Safety at Every Step</h2>
@@ -79,7 +79,7 @@ function App() {
             <div className="feature-icon">📍</div>
             <h3>Safest Route</h3>
             <p>
-              Find routes based on available safety indicators
+              Explore routes using available safety indicators
               such as street lighting, reported incidents and
               nearby public places.
             </p>
@@ -90,47 +90,41 @@ function App() {
             <div className="feature-icon">🚨</div>
             <h3>Emergency SOS</h3>
             <p>
-              Get quick access to emergency contacts and
-              essential support information when needed.
+              Access emergency contacts and essential support
+              information whenever needed.
             </p>
             <a href="#sos">Get Help →</a>
           </div>
 
           <div className="feature-card">
             <div className="feature-icon">🛡️</div>
-            <h3>Safety Awareness</h3>
+            <h3>Community Reporting</h3>
             <p>
-              Learn important safety practices, useful
-              emergency numbers and precautionary measures.
+              Share local safety concerns and help others
+              stay informed about their surroundings.
             </p>
-            <a href="#safety">Learn More →</a>
+            <a href="#community">Learn More →</a>
           </div>
 
         </div>
       </section>
 
-      {/* Route Section */}
-      <section className="info-section" id="route">
-        <h2>Choose a Safer Journey</h2>
-        <p>
-          Our planned route feature will analyse available
-          safety-related information to help users make
-          informed travel decisions.
-        </p>
-        <button className="primary-btn">
-          Coming Soon
-        </button>
-      </section>
+      {/* Safe Route */}
+   
+<section className="route-section" id="route">
+  <MapSection />
+</section>
 
-      {/* Emergency Section */}
-      <section className="emergency-section" id="sos">
-        <h2>Need Emergency Assistance?</h2>
+
+      {/* Emergency SOS */}
+<SOSSection />
+      {/* Community Reporting */}
+      <section className="info-section" id="community">
+        <h2>Your Voice Can Help Others</h2>
         <p>
-          In India, dial 112 for emergency assistance.
+          Share safety concerns and contribute useful
+          information about your local surroundings.
         </p>
-        <a href="tel:112" className="emergency-btn">
-          Call Emergency 112
-        </a>
       </section>
 
       {/* Safety Tips */}
