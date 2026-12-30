@@ -458,7 +458,7 @@ footer p {
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 480px) {npm
   .team-container {
     grid-template-columns: 1fr;
   }
