@@ -1,6 +1,6 @@
 
 import './App.css'
-import MapSection from './MapSection.jsx'
+import MapSection from "./mapSection.jsx";
 import SOSSection from './SOSSection'
 
 function App() {
